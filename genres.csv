@@ -1,0 +1,20 @@
+genre,movie_count,average_rating
+Drama,7913,6.75
+Comedy,6593,6.37
+Thriller,4246,6.28
+Action,3654,6.39
+Romance,2925,6.63
+Horror,2641,5.97
+Adventure,2443,6.53
+Crime,2437,6.57
+Family,1856,6.6
+Science Fiction,1826,6.3
+Fantasy,1761,6.59
+Animation,1589,7.0
+Mystery,1489,6.43
+History,822,6.98
+Music,587,6.91
+War,576,6.96
+Documentary,505,7.25
+TV Movie,392,6.62
+Western,302,6.64
